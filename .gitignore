@@ -1,0 +1,11 @@
+/target/
+/out/
+*.iml
+.idea/workspace.xml
+.DS_Store
+*.log
+.classpath
+.project
+.settings/
+.mvn/maven.config
+ISSUE_DESCRIPTIONS.md
